@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1660" height="660" viewBox="0 0 1660 660">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#13232B" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#13232B"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#13232B" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#13232B"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#13232B" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="60" cy="202" r="12" fill="#fff" stroke="#13232B" stroke-width="1.5"/>
+<polyline points="60,214 60,248" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<polyline points="38,226 82,226" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<polyline points="40,276 60,248 80,276" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<text x="60.0" y="296.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#13232B">Cliente</text>
+<text x="60.0" y="314.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#13232B">(localhost:3000)</text>
+<rect x="130" y="200" width="220" height="100" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="324" y="208" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="320" y="212" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="320" y="220" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="240.0" y="225.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="240.0" y="244.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">SeguridadConfig</text>
+<text x="240.0" y="263.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">CORS: localhost:3000</text>
+<text x="240.0" y="282.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">permitAll, sin login</text>
+<rect x="400" y="90" width="280" height="330" rx="8" fill="none" stroke="#13232B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="412.0" y="112.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#13232B">1. Controladores</text>
+<rect x="420" y="140" width="240" height="80" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="634" y="148" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="630" y="152" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="630" y="160" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="540.0" y="165.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="540.0" y="184.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">AreaCriticaControlador</text>
+<text x="540.0" y="203.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">/api/areas-criticas</text>
+<rect x="420" y="290" width="240" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="634" y="298" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="630" y="302" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="630" y="310" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="540.0" y="310.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="540.0" y="329.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">EvaluacionFerroviaria</text>
+<text x="540.0" y="348.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Controlador</text>
+<text x="540.0" y="367.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">/api/evaluaciones-ferroviarias</text>
+<rect x="730" y="90" width="270" height="330" rx="8" fill="none" stroke="#13232B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="742.0" y="112.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#13232B">2. Servicios</text>
+<rect x="745" y="140" width="240" height="80" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="959" y="148" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="955" y="152" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="955" y="160" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="865.0" y="165.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="865.0" y="184.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">AreaCriticaServicio</text>
+<text x="865.0" y="203.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">DTO a mano</text>
+<rect x="745" y="290" width="240" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="959" y="298" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="955" y="302" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="955" y="310" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="865.0" y="310.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="865.0" y="329.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">EvaluacionFerroviaria</text>
+<text x="865.0" y="348.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Servicio</text>
+<text x="865.0" y="367.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">valida que exista el área</text>
+<rect x="1060" y="90" width="280" height="330" rx="8" fill="none" stroke="#13232B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1072.0" y="112.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#13232B">3. Repositorios (JPA)</text>
+<rect x="1080" y="140" width="240" height="80" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="1294" y="148" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1290" y="152" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1290" y="160" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="1200.0" y="174.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="1200.0" y="193.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">AreaCriticaRepositorio</text>
+<rect x="1080" y="290" width="240" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="1294" y="298" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1290" y="302" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="1290" y="310" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="1200.0" y="320.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="1200.0" y="339.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">EvaluacionFerroviaria</text>
+<text x="1200.0" y="358.2" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Repositorio</text>
+<path d="M1410,192 V318 A110.0,12 0 0 0 1630,318 V192" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<ellipse cx="1520.0" cy="192" rx="110.0" ry="12" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<text x="1520.0" y="238.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«database»</text>
+<text x="1520.0" y="257.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">MySQL</text>
+<text x="1520.0" y="276.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">sigdb</text>
+<text x="1520.0" y="295.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">localhost:3306</text>
+<polyline points="90,250 130,250" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<rect x="94.0" y="225.5" width="32.0" height="16.5" fill="#fff"/>
+<text x="110.0" y="236.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#13232B">HTTP</text>
+<polyline points="350,250 400,250" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="660,180 745,180" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="985,180 1080,180" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="660,330 745,330" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="985,330 1080,330" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<polyline points="985,310 1030,310 1030,205 1080,205" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<text x="1090.0" y="255.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#13232B">existsById(areaCriticaEntityId)</text>
+<polyline points="1320,180 1365,180 1365,255" fill="none" stroke="#13232B" stroke-width="1.50"/>
+<polyline points="1320,330 1365,330 1365,255 1410,255" fill="none" stroke="#13232B" stroke-width="1.50" marker-end="url(#open)"/>
+<text x="1388.0" y="345.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#13232B">JDBC</text>
+<rect x="745" y="480" width="240" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="959" y="488" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="955" y="492" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="955" y="500" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="865.0" y="500.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«mapper»</text>
+<text x="865.0" y="519.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">EvaluacionFerroviaria</text>
+<text x="865.0" y="538.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Mapper</text>
+<text x="865.0" y="557.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">MapStruct</text>
+<polyline points="865,380 865,480" fill="none" stroke="#13232B" stroke-width="1.50" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="875.0" y="452.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#13232B">«use»</text>
+<rect x="420" y="480" width="240" height="90" rx="8" fill="#F4FAF9" stroke="#13232B" stroke-width="1.6"/>
+<rect x="634" y="488" width="16" height="20" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="630" y="492" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<rect x="630" y="500" width="8" height="4" fill="#F4FAF9" stroke="#13232B" stroke-width="1.1"/>
+<text x="540.0" y="500.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#13232B">«component»</text>
+<text x="540.0" y="519.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">ManejadorGlobal</text>
+<text x="540.0" y="538.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#13232B">Excepcion</text>
+<text x="540.0" y="557.7" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#13232B">@ControllerAdvice</text>
+<polyline points="540,380 540,480" fill="none" stroke="#13232B" stroke-width="1.50" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="550.0" y="452.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#13232B">excepciones</text>
+<path d="M1060,470 H1566 L1580,484 V570 H1060 Z" fill="#FFF8E6" stroke="#13232B" stroke-width="1.2"/>
+<path d="M1566,470 V484 H1580" fill="none" stroke="#13232B" stroke-width="1.1"/>
+<text x="1070.0" y="492.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">RecursoNoEncontradoExcepcion responde 404</text>
+<text x="1070.0" y="510.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">con su mensaje. Cualquier otra excepción</text>
+<text x="1070.0" y="528.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#13232B">responde 500 "Error interno del servidor".</text>
+<text x="830.0" y="646.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#4B5B63">Diagrama de componentes. Una petición atraviesa las capas 1 a 3 hasta MySQL.</text>
+</svg>
